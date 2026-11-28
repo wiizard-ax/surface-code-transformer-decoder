@@ -1,0 +1,6 @@
+stim>=1.14
+pymatching>=2.2
+torch>=2.2
+numpy>=1.26
+matplotlib>=3.8
+pytest>=8.0
